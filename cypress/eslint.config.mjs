@@ -1,6 +1,9 @@
 import { defineConfig, globalIgnores } from 'eslint/config';
 import { baseConfig } from '@n8n/eslint-config/base';
 import cypressPlugin from 'eslint-plugin-cypress/flat';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 export default defineConfig(
 	globalIgnores(['scripts/**/*.js']),

@@ -1,6 +1,9 @@
 import { defineConfig } from 'eslint/config';
 import { baseConfig } from '@n8n/eslint-config/base';
 import playwrightPlugin from 'eslint-plugin-playwright';
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 export default defineConfig(
 	{
