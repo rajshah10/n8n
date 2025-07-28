@@ -8,10 +8,6 @@ npm-debug.log*
 yarn.lock
 google-generated-credentials.json
 _START_PACKAGE
-.env
-.vscode/*
-!.vscode/extensions.json
-!.vscode/settings.default.json
 .idea
 nodelinter.config.json
 **/package-lock.json
@@ -34,3 +30,8 @@ compiled_app_output
 trivy_report*
 compiled
 packages/cli/src/modules/my-feature
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
